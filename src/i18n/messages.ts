@@ -7,6 +7,7 @@ const en = {
       'Join verified communities going on the same routes as you. Drive together and split the cost of your commute.',
   },
   nav: {
+    skipToContent: 'Skip to content',
     homeAria: 'Coride home',
     home: 'Home',
     joinWaitlist: 'Join the waitlist',
@@ -355,6 +356,7 @@ const lv = {
       'Pievienojies kolēģiem, kas brauc pa tiem pašiem maršrutiem. Brauc kopā un dali ceļa izmaksas.',
   },
   nav: {
+    skipToContent: 'Pāriet uz saturu',
     homeAria: 'Coride sākums',
     home: 'Sākums',
     joinWaitlist: 'Piesakies agrīnai piekļuvei',

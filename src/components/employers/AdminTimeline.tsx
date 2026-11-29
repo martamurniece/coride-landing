@@ -86,13 +86,12 @@ export function AdminTimeline() {
                 type="button"
                 role="tab"
                 aria-selected={active}
-                aria-label={label}
                 className={`emStop${i <= stage ? ' passed' : ''}${active ? ' on' : ''}`}
                 onClick={() => go(i)}
               >
                 <span className="emStopDot" aria-hidden="true" />
-                <span className="emStopLabel emStopLong" aria-hidden="true">{label}</span>
-                <span className="emStopLabel emStopShort" aria-hidden="true">{tl.stagesShort[i]}</span>
+                <span className="emStopLabel emStopLong">{label}</span>
+                <span className="emStopLabel emStopShort">{tl.stagesShort[i]}</span>
               </button>
             );
           })}

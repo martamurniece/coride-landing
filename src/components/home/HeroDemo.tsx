@@ -370,7 +370,7 @@ export function HeroDemo() {
         })}
       </div>
 
-      <div className="hdMap" role="img" aria-label={d.mapAria}>
+      <div className="hdMap" role="group" aria-label={d.mapAria}>
         <svg aria-hidden="true" viewBox={`0 0 ${MAP_W} ${MAP_H}`} className="hdMapSvg">
           {STREETS.map((s) => (
             <path key={s} d={s} stroke="#EEEEEE" strokeWidth="14" strokeLinecap="round" fill="none" />
@@ -400,7 +400,7 @@ export function HeroDemo() {
                 {match && !on && <span aria-hidden="true" className="hdPing" />}
                 <button
                   type="button"
-                  aria-label={fmt(on ? d.removeAria : d.addAria, { name: p.first })}
+                  aria-label={`${p.ini}, ${fmt(on ? d.removeAria : d.addAria, { name: p.first })}`}
                   aria-pressed={on}
                   disabled={!match}
                   onClick={() => toggle(p.id)}

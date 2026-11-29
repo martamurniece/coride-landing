@@ -20,6 +20,16 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* ── Skip link: hidden until focused (WCAG 2.4.1) ────── */
+.skipLink {
+  position: absolute; left: 16px; top: -100px; z-index: 1000;
+  padding: 10px 16px; border-radius: var(--radius-md);
+  background: var(--ink-950); color: var(--text-inverse);
+  font-family: var(--font-body); font-size: 15px; font-weight: 600; text-decoration: none;
+}
+.skipLink:focus { top: 16px; }
+[tabindex="-1"]:focus { outline: none; }
+
 /* ── Page shell ──────────────────────────────────────── */
 .page {
   position: relative;
