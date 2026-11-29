@@ -106,7 +106,7 @@
 .hStatMagenta { background: #F7E4F3; }
 .hStatFig { display: flex; align-items: baseline; flex-wrap: wrap; gap: 16px; font-weight: 800; letter-spacing: -2px; line-height: 1; }
 .hStatFrom, .hStatTo { font-size: 64px; }
-.hStatOrange .hStatFrom { color: var(--orange); }
+.hStatOrange .hStatFrom { color: var(--line-orange-600); } /* 3.7:1 on the peach card; --orange is 2.6:1 */
 .hStatMagenta .hStatFrom { color: var(--magenta); }
 .hStatTo { color: var(--ink); }
 .hStatArrow { font-size: 38px; color: var(--muted); letter-spacing: 0; }
