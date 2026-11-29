@@ -38,6 +38,14 @@ export function SmoothScroll() {
         target.scrollIntoView({ behavior: reduced.matches ? 'instant' : 'smooth' });
       }
       history.pushState(null, '', href);
+
+      // preventDefault() above also stops the browser from moving focus, so
+      // keyboard and screen reader users would stay at the link. Move focus
+      // to the target without a second scroll (WCAG 2.4.1, 2.4.3).
+      if (target.tabIndex < 0 && !target.hasAttribute('tabindex')) {
+        target.setAttribute('tabindex', '-1');
+      }
+      target.focus({ preventScroll: true });
     };
 
     document.addEventListener('click', onAnchorClick);

@@ -41,13 +41,15 @@ export default async function Home({
   return (
     <div className="page homePage">
       <Nav ctaHref="#signup" />
-      <HomeRoad />
-      <HomeHero />
-      <HomeProblem />
-      <HomeImpact />
-      <HomeBackers />
-      <HomeHow />
-      <SignupForm />
+      <main id="main" tabIndex={-1}>
+        <HomeRoad />
+        <HomeHero />
+        <HomeProblem />
+        <HomeImpact />
+        <HomeBackers />
+        <HomeHow />
+        <SignupForm />
+      </main>
       <Footer showSupport={false} />
     </div>
   );

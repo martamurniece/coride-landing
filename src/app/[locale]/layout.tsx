@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { SmoothScroll } from '@/components/SmoothScroll';
 import { LocaleProvider } from '@/i18n/LocaleProvider';
 import { LOCALES, isLocale } from '@/i18n/types';
+import { messages } from '@/i18n/messages';
 import OrganizationSchema from '../organization-schema';
 import '../../styles/globals.css';
 import '../../styles/ui.css';
@@ -36,6 +37,8 @@ export default async function RootLayout({
   return (
     <html lang={locale}>
       <body>
+        {/* First stop for keyboard users: jump past the navigation (WCAG 2.4.1) */}
+        <a className="skipLink" href="#main">{messages[locale].nav.skipToContent}</a>
         <OrganizationSchema />
         <LocaleProvider locale={locale}>
           <SmoothScroll />

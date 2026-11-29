@@ -35,7 +35,9 @@ export default async function EmployersPage({
   return (
     <div className="page empPage">
       <EmployersNav />
-      <EmployersContent />
+      <main id="main" tabIndex={-1}>
+        <EmployersContent />
+      </main>
       <Footer />
     </div>
   );

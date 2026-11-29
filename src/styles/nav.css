@@ -42,7 +42,7 @@
   overflow: hidden;
 }
 .lang button {
-  padding: 5px 10px; color: var(--text-tertiary); cursor: pointer;
+  padding: 5px 10px; color: var(--text-secondary); cursor: pointer;
   border: none; background: transparent; font: inherit;
 }
 .lang button.on { background: var(--ink-950); color: var(--text-inverse); }

@@ -9,7 +9,7 @@ export function PrivacyContent() {
   const p = t.privacy;
 
   return (
-    <main className="legalDoc">
+    <main className="legalDoc" id="main" tabIndex={-1}>
       <article className="legalInner">
         <h1>{p.title}</h1>
         <p className="legalMeta">{p.updated}</p>
